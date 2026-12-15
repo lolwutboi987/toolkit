@@ -2,7 +2,8 @@
     const imageUrl = new URL('glep.png', document.currentScript.src).href;
     const app = document.querySelector('.app-window');
     const minimize = document.querySelector('[data-minimize]');
-    if (!app || !minimize) return;
+    const close = document.querySelector('[data-close]');
+    if (!app || !minimize || !close) return;
 
     minimize.addEventListener('click', () => {
         app.hidden = true;
@@ -22,4 +23,8 @@
         window.scrollTo(0, 0);
         heading.focus();
     }, { once: true });
+
+    close.addEventListener('click', () => {
+        window.location.assign('https://hackclub.com/');
+    });
 })();

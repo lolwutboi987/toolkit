@@ -6,8 +6,8 @@ retro Notepad styling, and Glep window controls.
 Extracted from `lolwutboi987/evanle.dev` at commit
 `1b13df39dcd6df97c30349c48358a335a796d0c7`. The original website is unchanged.
 
-This copy is independent: it has no canonical URL, no evanle.dev menu item, and
-no close button.
+This copy is independent: it has no canonical URL and no evanle.dev menu item.
+The close button returns to hackclub.com.
 
 ## Edit
 
