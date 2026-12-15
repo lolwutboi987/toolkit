@@ -253,6 +253,14 @@ h1 {
     transform: translate(1px, 1px);
 }
 
+.fine-print {
+    margin: 26px 0 0;
+    font-family: Tahoma, "Microsoft Sans Serif", "MS Sans Serif", Arial, sans-serif;
+    font-size: 11px;
+    line-height: 14px;
+    color: #505050;
+}
+
 .status-bar {
     margin: 4px 6px 6px;
     display: grid;
